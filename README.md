@@ -1,5 +1,5 @@
 <div align="center">
-    
+
 # TUI.zig
 
 <a href="https://muhammad-fiaz.github.io/tui.zig/"><img src="https://img.shields.io/badge/docs-muhammad--fiaz.github.io-blue" alt="Documentation"></a>
@@ -13,9 +13,8 @@
 <img src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue" alt="Supported Platforms">
 <a href="https://github.com/muhammad-fiaz/tui.zig/actions/workflows/github-code-scanning/codeql"><img src="https://github.com/muhammad-fiaz/tui.zig/actions/workflows/github-code-scanning/codeql/badge.svg" alt="CodeQL"></a>
 <a href="https://github.com/muhammad-fiaz/tui.zig/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/tui.zig?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
-<a href="https://pay.muhammadfiaz.com"><img src="https://img.shields.io/badge/Sponsor-pay.muhammadfiaz.com-ff69b4?style=flat&logo=heart" alt="Sponsor"></a>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/Sponsor-GitHub-pink?style=social&logo=github" alt="GitHub Sponsors"></a>
 <a href="https://hits.sh/muhammad-fiaz/tui.zig/"><img src="https://hits.sh/muhammad-fiaz/tui.zig.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>A Fast, Native Terminal User Interface Library for Zig.</em></p>
 
@@ -29,7 +28,7 @@
 `tui.zig` is a native Terminal User Interface (TUI) framework for Zig **0.17.0+**, built for terminal applications, interactive dashboards, form workflows, system monitors, and terminal graphics without C dependencies.
 
 > [!TIP]
-> If you build with tui.zig, make sure to give it a ⭐ star.
+> If you build with tui.zig, make sure to give it a star.
 
 ---
 
@@ -58,9 +57,9 @@
 - **Constraint-based & responsive layout engine:** Partitions viewports on the stack using `rows`, `cols`, and `splitFixed` with fixed sizes, percentages, ratios, min/max bounds, weighted `.fill`, flex spacing, edge-merged borders, and responsive breakpoint helpers (`ui.isCompact`).
 - **OKLCH color palettes & 17 built-in themes:** Supports 24-bit RGB, HSL, HSV, Hex, CSS named colors, and native OKLCH (`Color.oklch`), alongside 26 OKLCH color families (`slate`, `stone`, `sky`, `lime`, `fuchsia`, `mauve`, `olive`, `mist`, `taupe`, etc.), automatic degradation to ANSI-256 and ANSI-16 terminals, JSON theme loading, and 17 built-in presets.
 - **40+ widgets, shell navigation, plots, i18n & VT emulation:**
-  - *Navigation & Layout:* `Navbar`, `Sidebar` (LTR/RTL), cascading `DropdownMenu`, `StatusBar`, `Block` panels, `Tabs`, `Accordion`, `Stepper`, `Pagination`, `Popup`, and overflow-safe `ToastManager`.
-  - *Text, Inputs & Data:* Wrapping paragraphs, Markdown viewer, tables, lists, collapsible trees, live-validated `TextInput`, multi-line `TextArea`, switches, sliders, calendars, command palettes, `KeyValueList`, `LogViewer` (with `EWIDT` target matrix), `DiffViewer`, and an embedded `TerminalView` (`VtScreen`).
-  - *Charts, Motion & Extensibility:* Gauges, sparklines, bar charts, XY charts (`.area`, `.step`, `.line`, `.scatter`, `.bar`), `PieChart`, `Heatmap`, vector canvases, custom `BitmapFont` and client-owned `Locale`/RTL support, `Tween`/`Spring`/`Transition` motion primitives, `Skeleton` shimmers, `tui.fx` buffer effects, and zero-vtable custom widget dispatch (`ui.renderWidget` and `ui.renderStateful`).
+ - *Navigation & Layout:* `Navbar`, `Sidebar` (LTR/RTL), cascading `DropdownMenu`, `StatusBar`, `Block` panels, `Tabs`, `Accordion`, `Stepper`, `Pagination`, `Popup`, and overflow-safe `ToastManager`.
+ - *Text, Inputs & Data:* Wrapping paragraphs, Markdown viewer, tables, lists, collapsible trees, live-validated `TextInput`, multi-line `TextArea`, switches, sliders, calendars, command palettes, `KeyValueList`, `LogViewer` (with `EWIDT` target matrix), `DiffViewer`, and an embedded `TerminalView` (`VtScreen`).
+ - *Charts, Motion & Extensibility:* Gauges, sparklines, bar charts, XY charts (`.area`, `.step`, `.line`, `.scatter`, `.bar`), `PieChart`, `Heatmap`, vector canvases, custom `BitmapFont` and client-owned `Locale`/RTL support, `Tween`/`Spring`/`Transition` motion primitives, `Skeleton` shimmers, `tui.fx` buffer effects, and zero-vtable custom widget dispatch (`ui.renderWidget` and `ui.renderStateful`).
 - **Inline scrollback & headless CI testing:** Supports fullscreen alternate screens, fixed sub-rectangles, `.inline_height` viewports that append to terminal scrollback via `insertBefore`, and an in-memory backend for deterministic unit and `--headless` snapshot testing.
 
 > [!NOTE]
@@ -211,18 +210,18 @@ Pin a stable release tarball OR track `main` explicitly in `build.zig.zon`:
 ```zig
 // Option A: Stable release version pinning (v0.1.0)
 .dependencies = .{
-    .tui = .{
-        .url = "https://github.com/muhammad-fiaz/tui.zig/archive/refs/tags/0.1.0.tar.gz",
-        .hash = "...", // Run `zig fetch --save <url>` to populate hash
-    },
+ .tui = .{
+ .url = "https://github.com/muhammad-fiaz/tui.zig/archive/refs/tags/0.1.0.tar.gz",
+ .hash = "...", // Run `zig fetch --save <url>` to populate hash
+ },
 },
 
 // Option B: Direct main branch tracking
 .dependencies = .{
-    .tui = .{
-        .url = "git+https://github.com/muhammad-fiaz/tui.zig.git#main",
-        .hash = "...", // Run `zig fetch --save git+https://github.com/muhammad-fiaz/tui.zig.git#main`
-    },
+ .tui = .{
+ .url = "git+https://github.com/muhammad-fiaz/tui.zig.git#main",
+ .hash = "...", // Run `zig fetch --save git+https://github.com/muhammad-fiaz/tui.zig.git#main`
+ },
 },
 ```
 
@@ -245,9 +244,9 @@ To depend on a local checkout from another project:
 
 ```zig
 .dependencies = .{
-    .tui = .{
-        .path = "../tui.zig",
-    },
+ .tui = .{
+ .path = "../tui.zig",
+ },
 },
 ```
 
@@ -259,8 +258,8 @@ To depend on a local checkout from another project:
 
 ```zig
 const tui_dep = b.dependency("tui", .{
-    .target = target,
-    .optimize = optimize,
+ .target = target,
+ .optimize = optimize,
 });
 exe.root_module.addImport("tui", tui_dep.module("tui"));
 ```
@@ -276,64 +275,64 @@ const std = @import("std");
 const tui = @import("tui");
 
 const State = struct {
-    ticks: u64 = 0,
-    ratio: f64 = 0.65,
+ ticks: u64 = 0,
+ ratio: f64 = 0.65,
 };
 
 fn onEvent(state: *State, event: tui.Event, app: *tui.App) !bool {
-    switch (event) {
-        .key => |k| if (k.isChar('q') or event.isEscape() or event.isCtrlC()) {
-            app.quit();
-            return false;
-        },
-        .tick => state.ticks +%= 1,
-        else => {},
-    }
-    return true;
+ switch (event) {
+ .key => |k| if (k.isChar('q') or event.isEscape() or event.isCtrlC()) {
+ app.quit();
+ return false;
+ },
+ .tick => state.ticks +%= 1,
+ else => {},
+ }
+ return true;
 }
 
 fn render(state: *State, ui: *tui.Ui) !void {
-    ui.fillThemeSurface();
-    const layout = ui.rows(3, .{ .{ .length = 1 }, .{ .fill = 1 }, .{ .length = 1 } }, .{});
+ ui.fillThemeSurface();
+ const layout = ui.rows(3, .{ .{ .length = 1 }, .{ .fill = 1 }, .{ .length = 1 } }, .{});
 
-    var hdr = layout[0];
-    hdr.header(.{ .title = "tui.zig", .subtitle = "Quick Start", .right = "v" ++ tui.version }, hdr.area);
+ var hdr = layout[0];
+ hdr.header(.{ .title = "tui.zig", .subtitle = "Quick Start", .right = "v" ++ tui.version }, hdr.area);
 
-    var center = layout[1].margin(tui.Margin.symmetric(4, 2));
-    try center.panel(.{
-        .title = "Welcome",
-        .focused = true,
-        .padding = tui.Padding.uniform(1),
-    }, center.area, state, struct {
-        fn draw(st: *State, p: *tui.Ui) !void {
-            try p.paragraph(.{
-                .raw = "Native Zig 0.17.0+ terminal rendering with double buffering and explicit allocators.",
-                .wrap = .word,
-            }, null);
-            p.space(1);
-            try p.gauge(.{ .ratio = st.ratio, .label = "Build 65%" }, null);
-            p.space(1);
-            p.spinner(.{ .tick = st.ticks, .label = "Event loop running" }, null);
-        }
-    }.draw);
+ var center = layout[1].margin(tui.Margin.symmetric(4, 2));
+ try center.panel(.{
+ .title = "Welcome",
+ .focused = true,
+ .padding = tui.Padding.uniform(1),
+ }, center.area, state, struct {
+ fn draw(st: *State, p: *tui.Ui) !void {
+ try p.paragraph(.{
+ .raw = "Native Zig 0.17.0+ terminal rendering with double buffering and explicit allocators.",
+ .wrap = .word,
+ }, null);
+ p.space(1);
+ try p.gauge(.{ .ratio = st.ratio, .label = "Build 65%" }, null);
+ p.space(1);
+ p.spinner(.{ .tick = st.ticks, .label = "Event loop running" }, null);
+ }
+ }.draw);
 
-    var ft = layout[2];
-    ft.statusBar(.{
-        .left = &.{.{ .text = "READY", .badge = true }},
-        .right = &.{.{ .text = "q / Esc Quit" }},
-    }, ft.area);
+ var ft = layout[2];
+ ft.statusBar(.{
+ .left = &.{.{ .text = "READY", .badge = true }},
+ .right = &.{.{ .text = "q / Esc Quit" }},
+ }, ft.area);
 }
 
 pub fn main(init: std.process.Init) !void {
-    var app = try tui.init(init.gpa, .{
-        .io = init.io,
-        .settings = .{ .title = "tui.zig Quick Start" },
-    });
-    defer app.deinit();
+ var app = try tui.init(init.gpa, .{
+ .io = init.io,
+ .settings = .{ .title = "tui.zig Quick Start" },
+ });
+ defer app.deinit();
 
-    var state = State{};
-    try app.enter();
-    try app.run(&state, .{ .onEvent = onEvent, .render = render });
+ var state = State{};
+ try app.enter();
+ try app.run(&state, .{ .onEvent = onEvent, .render = render });
 }
 ```
 
@@ -354,3 +353,7 @@ Contributions are welcome! Please:
 ## License
 
 MIT License: see [LICENSE](LICENSE) for details. Copyright (c) 2026 Muhammad Fiaz.
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
